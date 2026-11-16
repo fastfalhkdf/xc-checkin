@@ -1,0 +1,39 @@
+# ---------- 依赖 ----------
+node_modules/
+
+# ---------- 构建产物 ----------
+dist/
+build/
+target/
+out/
+.hvigor/
+*.tsbuildinfo
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ---------- IDE / 编辑器 ----------
+.idea/
+.vscode/
+*.iml
+local.properties
+
+# ---------- 运行时数据 ----------
+*.log
+logs/
+uploads/
+
+# ---------- AI 工具状态 ----------
+.claude/
+.omc/
+.cursor/
+
+# ---------- 系统 ----------
+.DS_Store
+Thumbs.db
+
+# 真实人脸数据（含真实姓名/学号/人脸特征），仅本地保留
+students.real.json

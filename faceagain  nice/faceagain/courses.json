@@ -1,0 +1,12 @@
+[
+  {
+    "name": "测试",
+    "schedule": [
+      {
+        "weekday": 2,
+        "start_time": "01:19",
+        "end_time": "02:00"
+      }
+    ]
+  }
+]
