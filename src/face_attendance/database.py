@@ -7,13 +7,14 @@ from datetime import datetime, timedelta
 
 class Database:
     def __init__(self):
-        # 获取当前脚本所在目录的上级目录（faceagain目录）
+        # 定位项目根目录下的 data 目录（src/face_attendance -> src -> 项目根目录）
         current_dir = os.path.dirname(os.path.abspath(__file__))
-        parent_dir = os.path.dirname(current_dir)
-        
-        self.students_file = os.path.join(parent_dir, 'students.json')
-        self.attendance_file = os.path.join(parent_dir, 'attendance.json')
-        self.courses_file = os.path.join(parent_dir, 'courses.json')
+        project_root = os.path.dirname(os.path.dirname(current_dir))
+        data_dir = os.path.join(project_root, 'data')
+
+        self.students_file = os.path.join(data_dir, 'students.json')
+        self.attendance_file = os.path.join(data_dir, 'attendance.json')
+        self.courses_file = os.path.join(data_dir, 'courses.json')
         self._load_data()
     
     def _load_data(self):

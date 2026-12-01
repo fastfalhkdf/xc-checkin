@@ -20,7 +20,9 @@ class CameraManager:
     def __init__(self):
         self.available_cameras = []
         self.current_camera_index = 0
-        self.config_file = 'camera_config.json'
+        # 摄像头配置固定放在项目根目录，与运行目录无关
+        project_root = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+        self.config_file = os.path.join(project_root, 'camera_config.json')
         self.load_config()
         self.detect_cameras()
     
